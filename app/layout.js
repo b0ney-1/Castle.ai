@@ -39,6 +39,21 @@ const sourceSans = Source_Sans_3({
 export const metadata = {
   title: "Castle.ai",
   description: "Your move, powered by AI",
+  metadataBase: new URL("https://castle-ai.vercel.app"),
+  openGraph: {
+    type: "website",
+    url: "https://castle-ai.vercel.app/",
+    title: "Castle.ai — AI Chess Platform | Play & Improve Online",
+    description:
+      "Castle.ai is an AI-powered chess platform. Play smarter, analyze games, and challenge the AI. Your move, powered by AI.",
+    siteName: "Castle.ai",
+  },
+  twitter: {
+    card: "summary",
+    title: "Castle.ai — AI Chess Platform | Play & Improve Online",
+    description:
+      "Castle.ai is an AI-powered chess platform. Play smarter, analyze games, and challenge the AI.",
+  },
   icons: {
     icon: "/favicon.ico", // Updated path
     shortcut: "/favicon.ico",
